@@ -1,0 +1,22 @@
+Week 6 – Graded Assessments
+1. Week 6 Assessments - Graded 
+Platform: LMS (Lumen)
+Availability: 04 Dec 2026, from 10:00 AM onwards
+Submission deadline: Sunday, 06 Dec 2026, by End of Day (EOD) 11:59 PM.
+2. Week 6 MCQ Assessment
+Platform: LMS (Lumen)
+Questions: 25 MCQs
+Duration: 45 minutes
+Start time: 07 Dec 2026, from 5:00 PM onwards. 
+Important: Please ensure that assessment & assignment are completed within the specified timelines. 
+Check Lumen for assessment access and instructions, Upload the Project / Graded Assessment  in LMS.
+
+
+Week 6 - 
+Assessment Submission rubrics 
+ 
+MCP Server & Database Integration	0/30	
+Agent Architecture & Handoffs	0/25	
+Safety, Guardrails & Governance	0/25	
+Testing, Functionality & Demonstration	0/20	
+Total	0/100

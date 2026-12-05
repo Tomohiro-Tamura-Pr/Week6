@@ -1,0 +1,301 @@
+ticket_id,customer_id,created,category,priority,status,subject
+T-0012,C-009,2026-09-05,device,low,resolved,SIM not detected
+T-0246,C-019,2026-09-03,network,medium,resolved,No mobile data
+T-0253,C-033,2026-11-16,network,medium,resolved,No mobile data
+T-0288,C-003,2026-10-17,billing,medium,resolved,Refund not received
+T-0129,C-043,2026-11-25,network,high,resolved,Very slow evening speed
+T-0079,C-002,2026-10-28,billing,low,open,Late payment fee question
+T-0192,C-024,2026-11-18,network,medium,open,Router shows error E-1043
+T-0228,C-027,2026-10-15,network,medium,resolved,Very slow evening speed
+T-0124,C-016,2026-10-19,network,low,resolved,Very slow evening speed
+T-0019,C-058,2026-11-17,account,high,resolved,Moving house
+T-0250,C-011,2026-09-01,network,low,resolved,Very slow evening speed
+T-0138,C-051,2026-10-22,billing,medium,resolved,Bill higher than usual
+T-0186,C-024,2026-10-28,device,medium,open,eSIM transfer to new phone
+T-0103,C-030,2026-09-09,account,high,pending,Forgot password
+T-0286,C-038,2026-11-09,network,medium,open,Calls drop indoors
+T-0237,C-050,2026-11-08,billing,high,pending,Bill higher than usual
+T-0152,C-008,2026-10-12,network,medium,open,Calls drop indoors
+T-0207,C-021,2026-10-28,network,low,resolved,Very slow evening speed
+T-0057,C-060,2026-11-25,billing,low,resolved,Bill higher than usual
+T-0082,C-005,2026-10-04,account,high,resolved,Forgot password
+T-0009,C-048,2026-09-25,billing,high,open,Charged twice this month
+T-0243,C-039,2026-09-17,network,high,resolved,No internet since this morning
+T-0089,C-035,2026-09-23,other,medium,resolved,Shop opening hours
+T-0157,C-012,2026-10-07,account,medium,resolved,Forgot password
+T-0266,C-029,2026-11-20,account,medium,resolved,Forgot password
+T-0290,C-035,2026-11-09,network,medium,resolved,No mobile data
+T-0030,C-057,2026-10-21,other,high,resolved,Question about new plans
+T-0294,C-027,2026-10-24,device,medium,open,SIM not detected
+T-0135,C-018,2026-09-09,network,medium,pending,Calls drop indoors
+T-0244,C-011,2026-10-06,network,medium,open,Calls drop indoors
+T-0218,C-017,2026-09-22,account,high,resolved,Change email address
+T-0133,C-037,2026-10-12,billing,medium,resolved,Refund not received
+T-0023,C-023,2026-09-26,network,low,resolved,No mobile data
+T-0038,C-060,2026-11-28,account,low,open,Account locked
+T-0052,C-020,2026-11-19,billing,low,resolved,Late payment fee question
+T-0003,C-015,2026-09-20,billing,high,open,Charged twice this month
+T-0096,C-029,2026-11-12,network,medium,open,No mobile data
+T-0022,C-047,2026-11-22,device,medium,resolved,SIM not detected
+T-0185,C-007,2026-09-08,network,medium,open,Very slow evening speed
+T-0232,C-037,2026-10-20,account,high,open,Moving house
+T-0020,C-056,2026-11-08,network,medium,resolved,Very slow evening speed
+T-0008,C-035,2026-10-25,billing,high,open,Charged twice this month
+T-0205,C-033,2026-10-21,billing,high,resolved,Bill higher than usual
+T-0100,C-059,2026-10-21,network,low,open,Calls drop indoors
+T-0062,C-012,2026-09-03,device,low,open,eSIM transfer to new phone
+T-0238,C-022,2026-10-16,network,high,pending,No mobile data
+T-0070,C-030,2026-11-15,billing,medium,open,Refund not received
+T-0101,C-035,2026-10-22,billing,low,open,Bill higher than usual
+T-0168,C-017,2026-09-15,account,medium,open,Moving house
+T-0188,C-028,2026-11-16,account,medium,resolved,Forgot password
+T-0112,C-024,2026-11-14,device,high,open,SIM not detected
+T-0094,C-051,2026-09-28,billing,low,open,Bill higher than usual
+T-0056,C-026,2026-10-06,network,high,resolved,No internet since this morning
+T-0145,C-030,2026-09-20,billing,low,resolved,Refund not received
+T-0278,C-038,2026-10-06,billing,medium,resolved,Refund not received
+T-0258,C-035,2026-10-17,other,medium,resolved,Question about new plans
+T-0104,C-033,2026-09-08,network,medium,open,Very slow evening speed
+T-0240,C-023,2026-10-03,network,low,resolved,No internet since this morning
+T-0155,C-047,2026-11-24,billing,medium,resolved,Bill higher than usual
+T-0234,C-020,2026-11-27,device,medium,resolved,eSIM transfer to new phone
+T-0190,C-017,2026-09-02,device,high,resolved,Router LOS light is red
+T-0226,C-014,2026-10-25,network,medium,resolved,Possible outage in my area
+T-0151,C-031,2026-11-22,account,high,resolved,Change email address
+T-0006,C-027,2026-10-06,billing,high,open,Charged twice this month
+T-0174,C-003,2026-10-22,network,medium,resolved,Router shows error E-1043
+T-0268,C-015,2026-11-01,account,medium,open,Forgot password
+T-0164,C-007,2026-10-21,network,low,open,Possible outage in my area
+T-0114,C-037,2026-09-12,account,medium,resolved,Moving house
+T-0169,C-038,2026-09-02,network,low,open,Very slow evening speed
+T-0291,C-054,2026-09-25,network,medium,resolved,Calls drop indoors
+T-0235,C-033,2026-11-10,billing,medium,resolved,Refund not received
+T-0170,C-054,2026-09-03,other,high,resolved,Shop opening hours
+T-0197,C-014,2026-09-27,network,medium,resolved,Very slow evening speed
+T-0071,C-014,2026-11-08,account,medium,open,Account locked
+T-0208,C-015,2026-10-27,network,high,pending,Possible outage in my area
+T-0216,C-026,2026-09-03,other,low,resolved,Question about new plans
+T-0109,C-026,2026-11-13,account,high,pending,Account locked
+T-0091,C-036,2026-11-22,device,medium,resolved,SIM not detected
+T-0002,C-007,2026-11-24,billing,high,open,Charged twice this month
+T-0277,C-023,2026-10-05,network,medium,pending,Very slow evening speed
+T-0108,C-014,2026-10-17,network,medium,open,Calls drop indoors
+T-0249,C-024,2026-10-15,billing,medium,open,Late payment fee question
+T-0206,C-015,2026-10-24,account,medium,resolved,Forgot password
+T-0018,C-007,2026-11-16,network,low,resolved,Very slow evening speed
+T-0122,C-012,2026-11-21,billing,medium,resolved,Late payment fee question
+T-0219,C-037,2026-09-23,other,high,open,Question about new plans
+T-0224,C-012,2026-10-26,billing,high,resolved,Refund not received
+T-0060,C-052,2026-09-26,network,low,resolved,Possible outage in my area
+T-0014,C-059,2026-10-07,network,high,open,No mobile data
+T-0097,C-005,2026-11-07,account,low,resolved,Moving house
+T-0199,C-019,2026-10-02,network,medium,pending,No internet since this morning
+T-0148,C-040,2026-09-12,account,medium,open,Moving house
+T-0072,C-036,2026-09-17,network,low,open,Router shows error E-1043
+T-0239,C-034,2026-11-17,device,medium,resolved,eSIM transfer to new phone
+T-0066,C-032,2026-10-16,account,low,resolved,Account locked
+T-0143,C-043,2026-10-05,device,medium,resolved,eSIM transfer to new phone
+T-0137,C-009,2026-10-23,billing,medium,resolved,Refund not received
+T-0126,C-054,2026-09-18,network,high,pending,Possible outage in my area
+T-0293,C-038,2026-10-12,billing,medium,open,Bill higher than usual
+T-0005,C-022,2026-10-03,billing,high,open,Charged twice this month
+T-0110,C-025,2026-11-25,device,low,open,Router LOS light is red
+T-0061,C-019,2026-10-18,network,high,open,Possible outage in my area
+T-0140,C-009,2026-10-13,account,medium,resolved,Moving house
+T-0193,C-017,2026-10-14,other,low,resolved,Question about new plans
+T-0272,C-039,2026-11-09,device,low,resolved,SIM not detected
+T-0220,C-016,2026-10-05,billing,medium,open,Late payment fee question
+T-0113,C-049,2026-10-22,account,high,open,Change email address
+T-0175,C-006,2026-11-03,other,medium,resolved,Question about new plans
+T-0280,C-021,2026-11-03,device,medium,resolved,SIM not detected
+T-0247,C-033,2026-09-10,network,low,pending,Router shows error E-1043
+T-0254,C-009,2026-11-27,device,medium,resolved,SIM not detected
+T-0300,C-005,2026-10-10,network,medium,open,No internet since this morning
+T-0182,C-011,2026-11-26,network,high,open,No mobile data
+T-0063,C-018,2026-10-12,network,medium,resolved,Calls drop indoors
+T-0150,C-024,2026-10-14,account,low,open,Change email address
+T-0026,C-016,2026-11-05,network,high,open,Calls drop indoors
+T-0257,C-020,2026-11-18,network,medium,open,Very slow evening speed
+T-0279,C-012,2026-09-16,device,high,open,eSIM transfer to new phone
+T-0283,C-012,2026-11-13,network,low,pending,Router shows error E-1043
+T-0284,C-056,2026-10-05,network,high,resolved,Router shows error E-1043
+T-0153,C-048,2026-10-09,network,medium,pending,Very slow evening speed
+T-0053,C-035,2026-10-11,network,high,resolved,No mobile data
+T-0276,C-026,2026-09-25,account,medium,resolved,Forgot password
+T-0075,C-001,2026-09-25,network,medium,resolved,Router shows error E-1043
+T-0141,C-053,2026-09-22,device,medium,resolved,Router keeps restarting
+T-0050,C-044,2026-10-10,other,medium,resolved,Shop opening hours
+T-0213,C-040,2026-10-02,account,medium,resolved,Change email address
+T-0196,C-028,2026-11-11,billing,medium,resolved,Bill higher than usual
+T-0270,C-031,2026-09-04,network,high,pending,Possible outage in my area
+T-0297,C-045,2026-09-13,billing,low,resolved,Bill higher than usual
+T-0077,C-018,2026-09-27,billing,medium,resolved,Late payment fee question
+T-0139,C-001,2026-11-17,billing,high,pending,Late payment fee question
+T-0260,C-019,2026-09-01,billing,medium,pending,Late payment fee question
+T-0227,C-027,2026-10-28,account,medium,open,Forgot password
+T-0181,C-027,2026-11-12,account,low,resolved,Change email address
+T-0093,C-021,2026-09-12,other,high,open,Thank you message
+T-0039,C-041,2026-09-17,network,low,open,No mobile data
+T-0176,C-015,2026-11-23,network,medium,open,Calls drop indoors
+T-0275,C-001,2026-11-12,network,high,resolved,Very slow evening speed
+T-0107,C-014,2026-09-27,device,high,resolved,Router keeps restarting
+T-0073,C-021,2026-11-09,network,medium,pending,Calls drop indoors
+T-0074,C-001,2026-09-24,account,high,open,Moving house
+T-0105,C-034,2026-11-15,billing,low,resolved,Bill higher than usual
+T-0179,C-048,2026-11-06,network,medium,pending,Calls drop indoors
+T-0178,C-032,2026-11-04,network,low,open,Router shows error E-1043
+T-0289,C-049,2026-09-11,account,medium,pending,Forgot password
+T-0134,C-040,2026-09-02,network,high,resolved,Router shows error E-1043
+T-0203,C-028,2026-09-07,other,medium,resolved,Question about new plans
+T-0172,C-004,2026-09-12,network,high,pending,No internet since this morning
+T-0040,C-059,2026-11-09,other,medium,open,Thank you message
+T-0064,C-058,2026-09-15,account,low,open,Moving house
+T-0298,C-036,2026-09-18,account,high,resolved,Account locked
+T-0225,C-023,2026-09-17,other,medium,resolved,Thank you message
+T-0223,C-016,2026-09-18,network,medium,open,No mobile data
+T-0271,C-035,2026-10-16,account,high,resolved,Account locked
+T-0034,C-022,2026-11-09,network,high,open,No internet since this morning
+T-0191,C-002,2026-10-14,device,medium,pending,Router LOS light is red
+T-0007,C-027,2026-11-08,billing,high,open,Charged twice this month
+T-0256,C-039,2026-09-20,network,low,pending,No mobile data
+T-0045,C-052,2026-09-11,network,low,resolved,No internet since this morning
+T-0267,C-008,2026-11-08,billing,medium,open,Refund not received
+T-0106,C-052,2026-11-11,device,medium,resolved,SIM not detected
+T-0086,C-047,2026-09-01,network,high,open,Possible outage in my area
+T-0231,C-045,2026-10-22,account,medium,resolved,Forgot password
+T-0058,C-052,2026-09-05,account,medium,resolved,Moving house
+T-0028,C-021,2026-11-14,account,medium,open,Forgot password
+T-0004,C-021,2026-09-24,billing,high,open,Charged twice this month
+T-0261,C-022,2026-10-25,network,low,open,No internet since this morning
+T-0117,C-005,2026-10-17,device,low,resolved,eSIM transfer to new phone
+T-0285,C-037,2026-10-25,account,medium,open,Change email address
+T-0221,C-029,2026-11-08,billing,medium,open,Refund not received
+T-0127,C-012,2026-11-12,other,high,resolved,Shop opening hours
+T-0027,C-029,2026-10-01,account,medium,resolved,Moving house
+T-0209,C-029,2026-11-25,network,medium,resolved,No mobile data
+T-0065,C-048,2026-10-27,other,high,open,Thank you message
+T-0059,C-035,2026-10-06,network,medium,open,Calls drop indoors
+T-0183,C-004,2026-10-21,network,high,open,No mobile data
+T-0180,C-034,2026-11-08,network,medium,open,Calls drop indoors
+T-0095,C-050,2026-09-11,network,medium,resolved,Router shows error E-1043
+T-0259,C-022,2026-10-08,device,high,resolved,Router keeps restarting
+T-0042,C-026,2026-11-14,network,low,resolved,Calls drop indoors
+T-0187,C-041,2026-10-01,other,low,resolved,Thank you message
+T-0222,C-049,2026-11-01,network,high,resolved,Router shows error E-1043
+T-0069,C-036,2026-10-11,other,high,resolved,Thank you message
+T-0171,C-039,2026-09-10,network,high,open,Router shows error E-1043
+T-0217,C-041,2026-09-03,billing,low,resolved,Late payment fee question
+T-0032,C-022,2026-09-23,network,high,resolved,Very slow evening speed
+T-0021,C-040,2026-09-18,account,medium,resolved,Change email address
+T-0121,C-022,2026-11-04,account,high,resolved,Change email address
+T-0189,C-027,2026-10-07,device,medium,resolved,Router LOS light is red
+T-0046,C-059,2026-11-09,network,low,open,Calls drop indoors
+T-0044,C-016,2026-10-15,network,medium,resolved,Possible outage in my area
+T-0281,C-003,2026-09-11,account,low,open,Moving house
+T-0212,C-021,2026-11-25,billing,high,resolved,Late payment fee question
+T-0194,C-054,2026-09-08,other,low,pending,Question about new plans
+T-0166,C-046,2026-10-13,network,high,resolved,No mobile data
+T-0236,C-053,2026-10-12,account,high,open,Forgot password
+T-0262,C-029,2026-10-24,account,medium,resolved,Account locked
+T-0263,C-041,2026-09-08,other,low,open,Thank you message
+T-0161,C-008,2026-11-28,device,medium,resolved,Router LOS light is red
+T-0054,C-017,2026-11-13,device,high,resolved,SIM not detected
+T-0010,C-055,2026-09-25,billing,high,open,Charged twice this month
+T-0090,C-036,2026-10-10,device,low,resolved,eSIM transfer to new phone
+T-0102,C-017,2026-10-08,account,medium,resolved,Forgot password
+T-0265,C-040,2026-09-06,billing,high,resolved,Refund not received
+T-0036,C-009,2026-09-22,account,low,pending,Account locked
+T-0167,C-001,2026-11-12,other,medium,open,Thank you message
+T-0149,C-056,2026-11-21,device,high,open,Router LOS light is red
+T-0282,C-051,2026-09-12,account,high,resolved,Account locked
+T-0051,C-033,2026-11-21,network,low,resolved,Very slow evening speed
+T-0292,C-052,2026-11-20,device,medium,open,eSIM transfer to new phone
+T-0163,C-049,2026-10-10,device,medium,open,eSIM transfer to new phone
+T-0037,C-007,2026-11-19,network,medium,resolved,Router shows error E-1043
+T-0080,C-043,2026-09-18,account,medium,open,Account locked
+T-0273,C-055,2026-09-04,network,low,resolved,Router shows error E-1043
+T-0211,C-005,2026-09-02,device,medium,resolved,eSIM transfer to new phone
+T-0156,C-002,2026-10-21,other,low,pending,Thank you message
+T-0125,C-011,2026-10-08,other,medium,resolved,Shop opening hours
+T-0083,C-017,2026-10-03,other,medium,resolved,Thank you message
+T-0123,C-031,2026-09-03,network,medium,pending,Calls drop indoors
+T-0295,C-050,2026-10-12,billing,medium,resolved,Late payment fee question
+T-0173,C-053,2026-10-23,account,medium,open,Change email address
+T-0165,C-027,2026-11-08,network,medium,pending,Possible outage in my area
+T-0245,C-055,2026-11-24,network,low,open,No mobile data
+T-0230,C-014,2026-09-21,network,low,resolved,Router shows error E-1043
+T-0210,C-055,2026-09-27,billing,medium,resolved,Bill higher than usual
+T-0033,C-007,2026-11-11,other,medium,resolved,Shop opening hours
+T-0287,C-042,2026-10-07,network,medium,open,Very slow evening speed
+T-0132,C-017,2026-09-10,network,low,open,No internet since this morning
+T-0214,C-051,2026-09-13,account,medium,open,Change email address
+T-0142,C-023,2026-10-16,network,low,resolved,Very slow evening speed
+T-0120,C-016,2026-11-19,billing,medium,open,Late payment fee question
+T-0274,C-046,2026-11-20,network,high,resolved,No internet since this morning
+T-0264,C-030,2026-10-08,network,high,open,Calls drop indoors
+T-0013,C-042,2026-11-09,network,medium,resolved,No internet since this morning
+T-0016,C-022,2026-11-20,account,medium,pending,Account locked
+T-0160,C-042,2026-10-17,billing,medium,resolved,Refund not received
+T-0200,C-024,2026-11-04,billing,medium,open,Refund not received
+T-0047,C-006,2026-09-09,network,low,resolved,Possible outage in my area
+T-0081,C-008,2026-10-08,network,medium,open,No mobile data
+T-0048,C-013,2026-10-18,device,medium,pending,SIM not detected
+T-0029,C-033,2026-11-05,account,medium,resolved,Forgot password
+T-0154,C-032,2026-09-07,network,high,open,No internet since this morning
+T-0158,C-059,2026-09-17,billing,high,resolved,Bill higher than usual
+T-0116,C-036,2026-11-12,account,low,resolved,Moving house
+T-0296,C-060,2026-10-02,other,medium,open,Shop opening hours
+T-0067,C-040,2026-09-18,account,low,resolved,Change email address
+T-0128,C-004,2026-09-17,billing,high,pending,Late payment fee question
+T-0233,C-056,2026-09-21,billing,medium,pending,Bill higher than usual
+T-0001,C-003,2026-11-19,billing,high,open,Charged twice this month
+T-0068,C-060,2026-10-13,network,medium,open,Calls drop indoors
+T-0229,C-017,2026-10-13,network,low,resolved,Very slow evening speed
+T-0136,C-005,2026-11-11,network,medium,pending,Calls drop indoors
+T-0269,C-054,2026-11-01,network,high,resolved,Calls drop indoors
+T-0177,C-052,2026-10-19,device,medium,open,Router keeps restarting
+T-0041,C-049,2026-11-06,account,medium,pending,Forgot password
+T-0251,C-020,2026-09-01,network,medium,open,Very slow evening speed
+T-0011,C-056,2026-11-20,billing,high,open,Charged twice this month
+T-0092,C-046,2026-10-01,billing,medium,pending,Refund not received
+T-0162,C-042,2026-10-11,network,medium,pending,Router shows error E-1043
+T-0195,C-055,2026-11-22,device,high,pending,Router LOS light is red
+T-0255,C-004,2026-10-02,device,high,open,Router LOS light is red
+T-0118,C-026,2026-09-23,billing,medium,resolved,Refund not received
+T-0076,C-004,2026-09-12,device,low,pending,Router LOS light is red
+T-0252,C-014,2026-09-28,network,medium,open,Calls drop indoors
+T-0043,C-044,2026-10-01,network,high,open,No mobile data
+T-0202,C-057,2026-11-19,device,high,pending,Router LOS light is red
+T-0215,C-033,2026-11-18,account,low,open,Forgot password
+T-0087,C-029,2026-10-11,device,medium,resolved,Router LOS light is red
+T-0204,C-037,2026-09-04,device,low,resolved,Router keeps restarting
+T-0242,C-009,2026-11-07,device,medium,resolved,eSIM transfer to new phone
+T-0017,C-030,2026-10-08,network,high,pending,No internet since this morning
+T-0055,C-023,2026-09-08,device,medium,resolved,eSIM transfer to new phone
+T-0024,C-052,2026-10-18,other,low,open,Question about new plans
+T-0144,C-028,2026-10-04,device,medium,open,eSIM transfer to new phone
+T-0299,C-039,2026-10-12,network,medium,resolved,Calls drop indoors
+T-0049,C-008,2026-09-16,account,high,open,Moving house
+T-0146,C-009,2026-10-27,account,high,resolved,Forgot password
+T-0147,C-015,2026-09-11,billing,medium,open,Late payment fee question
+T-0099,C-035,2026-09-22,network,medium,resolved,Very slow evening speed
+T-0098,C-058,2026-10-22,network,low,pending,Calls drop indoors
+T-0201,C-004,2026-11-15,billing,high,resolved,Refund not received
+T-0078,C-040,2026-11-13,network,low,resolved,Calls drop indoors
+T-0131,C-001,2026-11-22,network,low,pending,Calls drop indoors
+T-0159,C-052,2026-09-26,network,low,open,Calls drop indoors
+T-0025,C-025,2026-11-22,network,medium,resolved,No mobile data
+T-0111,C-056,2026-10-26,account,low,open,Change email address
+T-0241,C-049,2026-09-09,other,low,pending,Shop opening hours
+T-0088,C-025,2026-10-09,network,high,open,Calls drop indoors
+T-0035,C-053,2026-11-14,billing,medium,resolved,Refund not received
+T-0184,C-020,2026-09-08,device,medium,pending,SIM not detected
+T-0084,C-043,2026-09-13,account,low,open,Moving house
+T-0015,C-047,2026-09-05,network,medium,open,Router shows error E-1043
+T-0248,C-050,2026-10-13,other,low,resolved,Question about new plans
+T-0115,C-043,2026-09-23,other,medium,resolved,Question about new plans
+T-0031,C-057,2026-10-21,network,medium,resolved,No internet since this morning
+T-0085,C-002,2026-09-12,network,high,open,Router shows error E-1043
+T-0130,C-007,2026-11-06,device,high,pending,eSIM transfer to new phone
+T-0198,C-049,2026-11-06,other,low,open,Shop opening hours
+T-0119,C-051,2026-09-20,network,high,resolved,No internet since this morning

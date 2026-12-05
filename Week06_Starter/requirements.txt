@@ -1,0 +1,4 @@
+openai-agents>=0.26
+mcp>=2.3
+python-dotenv
+pytest

@@ -1,0 +1,6 @@
+.venv/
+.env
+smartdesk.db
+run_log.jsonl
+__pycache__/
+.pytest_cache/
